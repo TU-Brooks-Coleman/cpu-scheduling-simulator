@@ -9,6 +9,10 @@ import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 import javafx.stage.Stage;
 
+import com.example.algorithms.FCFS;
+import com.example.algorithms.RoundRobin;
+import com.example.algorithms.SJF;
+import com.example.algorithms.SRTF;
 import com.example.scheduling.*;
 import com.example.scheduling.Process;
 
@@ -174,7 +178,7 @@ public class App extends Application {
                 }
 
             case "Priority":
-                return new com.example.scheduling.Priority().schedule(processes);
+                return new com.example.algorithms.Priority().schedule(processes);
 
             default:
                 Alert alert = new Alert(Alert.AlertType.ERROR, "Unknown algorithm selected!");

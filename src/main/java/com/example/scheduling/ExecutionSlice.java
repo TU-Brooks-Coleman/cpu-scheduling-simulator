@@ -1,5 +1,7 @@
 package com.example.scheduling;
 
+// Holds a single execution slice for the Gantt chart.
+
 public class ExecutionSlice {
     private final String processId;
     private final int startTime;

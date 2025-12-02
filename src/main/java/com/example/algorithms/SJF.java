@@ -1,6 +1,13 @@
-package com.example.scheduling;
+package com.example.algorithms;
 import java.util.*;
 
+import com.example.scheduling.ExecutionSlice;
+import com.example.scheduling.Process;
+import com.example.scheduling.ScheduleResult;
+import com.example.scheduling.Scheduler;
+import com.example.scheduling.SchedulingOutput;
+
+// Shortest Job First (SJF) Scheduling Algorithm Implementation (Non-Preemptive)
 public class SJF implements Scheduler {
     @Override
     public SchedulingOutput schedule(List<Process> processes) {

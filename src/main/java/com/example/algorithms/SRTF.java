@@ -1,6 +1,13 @@
-package com.example.scheduling;
+package com.example.algorithms;
 import java.util.*;
 
+import com.example.scheduling.ExecutionSlice;
+import com.example.scheduling.Process;
+import com.example.scheduling.ScheduleResult;
+import com.example.scheduling.Scheduler;
+import com.example.scheduling.SchedulingOutput;
+
+// Shortest Remaining Time First (SRTF) Scheduling Algorithm Implementation (Preemptive)
 public class SRTF implements Scheduler {
     @Override
     public SchedulingOutput schedule(List<Process> processes) {

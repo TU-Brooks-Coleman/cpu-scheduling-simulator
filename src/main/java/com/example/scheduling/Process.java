@@ -1,5 +1,7 @@
 package com.example.scheduling;
-// Process.java
+
+// Holds the data for a single process.
+
 public class Process {
     private String id;
     private int arrivalTime;

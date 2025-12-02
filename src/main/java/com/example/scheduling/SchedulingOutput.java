@@ -3,7 +3,8 @@ import java.util.List;
 import java.util.ArrayList;
 import java.util.Comparator;
 
-// Wrapping class to hold scheduling results and timeline
+// Wrapping class to hold scheduling results and timeline (for Gantt chart).
+
 public class SchedulingOutput {
     private final List<ScheduleResult> results;
     private final List<ExecutionSlice> timeline;

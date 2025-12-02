@@ -9,10 +9,9 @@ import javafx.scene.control.TextField;
 import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 
-/**
- * Holds only the input fields for creating a Process.
- * Button logic lives elsewhere to keep separated.
- */
+
+// Holds only the input fields for creating a Process.
+
 public class ProcessForm extends VBox {
     private final TextField idField = new TextField();
     private final TextField arrivalField = new TextField();

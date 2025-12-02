@@ -1,7 +1,14 @@
-package com.example.scheduling;
+package com.example.algorithms;
 // FCFSScheduler.java
 import java.util.*;
 
+import com.example.scheduling.ExecutionSlice;
+import com.example.scheduling.Process;
+import com.example.scheduling.ScheduleResult;
+import com.example.scheduling.Scheduler;
+import com.example.scheduling.SchedulingOutput;
+
+// First-Come, First-Served (FCFS) Scheduling Algorithm Implementation
 public class FCFS implements Scheduler {
     @Override
     public SchedulingOutput schedule(List<Process> processes) {

@@ -4,6 +4,8 @@ import javafx.scene.control.*;
 import javafx.scene.layout.VBox;
 import javafx.geometry.Pos;
 
+// Allows user to select scheduling algorithm and input quantum if needed.
+
 public class AlgorithmSelection extends VBox {
     private final ComboBox<String> algorithmBox;
     private final TextField quantumField;

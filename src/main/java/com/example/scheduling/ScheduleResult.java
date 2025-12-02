@@ -1,6 +1,6 @@
 package com.example.scheduling;
-// ScheduleResult.java
 
+// Holds the scheduling results for a single process.
 
 public class ScheduleResult {
     private String processId;

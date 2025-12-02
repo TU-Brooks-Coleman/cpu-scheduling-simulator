@@ -9,6 +9,8 @@ import javafx.scene.control.*;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.VBox;
 
+// Displays the results table with averages below it.
+
 public class Results extends VBox {
     private final ObservableList<ScheduleResult> resultsList;
     private final TableView<ScheduleResult> table;

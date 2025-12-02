@@ -52,6 +52,7 @@ public class Simulation extends VBox {
             ganttChart.getChildren().add(blockWithLabel);
         }
 
+        // Add total completion time to right of chart
         if (!timeline.isEmpty()) {
             ExecutionSlice last = timeline.get(timeline.size() - 1);
             int totalCompletionTime = last.getStartTime() + last.getDuration();

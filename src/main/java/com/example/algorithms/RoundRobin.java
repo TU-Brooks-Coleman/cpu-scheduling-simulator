@@ -1,6 +1,13 @@
-package com.example.scheduling;
+package com.example.algorithms;
 import java.util.*;
 
+import com.example.scheduling.ExecutionSlice;
+import com.example.scheduling.Process;
+import com.example.scheduling.ScheduleResult;
+import com.example.scheduling.Scheduler;
+import com.example.scheduling.SchedulingOutput;
+
+// Round Robin Scheduling Algorithm Implementation
 public class RoundRobin implements Scheduler {
     private int quantum;
 
