@@ -1,6 +1,6 @@
-module com.example {
+module com.scheduler {
     requires javafx.controls;
     requires javafx.graphics;
-    exports com.example.scheduling;
-    exports com.example.ui;
+    exports com.scheduler.scheduling;
+    exports com.scheduler.ui;
 }
