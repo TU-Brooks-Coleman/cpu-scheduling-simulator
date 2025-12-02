@@ -10,6 +10,7 @@ import javafx.scene.control.TableView;
 import javafx.scene.layout.Priority;
 import javafx.scene.layout.StackPane;
 import javafx.scene.layout.VBox;
+import java.util.Arrays;
 
 /**
  * Displays the list of processes in a table. No input fields here.
@@ -30,8 +31,7 @@ public class ProcessListPane extends VBox {
 
         TableColumn<Process, Number> priorityCol = new TableColumn<>("Priority");
         priorityCol.setCellValueFactory(d -> new javafx.beans.property.SimpleIntegerProperty(d.getValue().getPriority()));
-
-        table.getColumns().addAll(idCol, arrivalCol, burstCol, priorityCol);
+        table.getColumns().addAll(Arrays.asList(idCol, arrivalCol, burstCol, priorityCol));
         table.setColumnResizePolicy(TableView.CONSTRAINED_RESIZE_POLICY);
         table.setPrefHeight(220);
 

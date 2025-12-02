@@ -14,6 +14,7 @@ import com.example.scheduling.Process;
 
 public class App extends Application {
 
+    @SuppressWarnings("exports")
     @Override
     public void start(Stage stage) {
         // New separated components
