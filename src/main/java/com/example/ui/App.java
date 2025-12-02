@@ -16,6 +16,8 @@ import com.example.algorithms.SRTF;
 import com.example.scheduling.*;
 import com.example.scheduling.Process;
 
+// Main application class that sets up the UI and handles interactions.
+
 public class App extends Application {
 
     @SuppressWarnings("exports")
@@ -34,6 +36,7 @@ public class App extends Application {
         runButton.setOnAction(e -> {
             runButton.setDisable(true); // prevent double-clicks
 
+            // Gather processes and run selected algorithm
             try {
                 var processes = processListPane.getProcessList();
                 if (processes.isEmpty()) {
@@ -141,6 +144,7 @@ public class App extends Application {
         root.setStyle("-fx-padding: 15px;");
         
         Scene scene = new Scene(root, 900, 700);
+
         // Load stylesheet and default to light mode
         scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
         root.getStyleClass().add("light");
@@ -157,6 +161,7 @@ public class App extends Application {
         stage.show();
     }
 
+    // Logic for running the selected scheduling algorithm
     private SchedulingOutput runSimulation(String algo, Integer quantum, java.util.List<Process> processes) {
         switch (algo) {
             case "FCFS":
