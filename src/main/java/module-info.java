@@ -1,4 +1,6 @@
 module com.example {
     requires javafx.controls;
-    exports com.example;
+    requires javafx.graphics;
+    exports com.example.scheduling;
+    exports com.example.ui;
 }
