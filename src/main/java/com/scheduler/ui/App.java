@@ -1,3 +1,12 @@
+/*
+ *  Brooks Coleman
+ *  COSC 439 Operating Systems
+ *  CPU Scheduling Simulation
+ *  2 December 2025
+ * 
+ *  This project simulates various CPU scheduling algorithms with a GUI.
+ */
+
 package com.scheduler.ui;
 
 import javafx.application.Application;
