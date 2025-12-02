@@ -1,0 +1,100 @@
+:root {} /* placeholder for JavaFX */
+
+/* Light theme (default) */
+.root.light {
+    -fx-background-color: #f5f7fb;
+    -fx-text-fill: #1e2227;
+}
+.label {
+    -fx-text-fill: inherit;
+}
+.button {
+    -fx-background-color: #e6eaf2;
+    -fx-text-fill: #1e2227;
+}
+.table-view {
+    -fx-background-color: #ffffff;
+    -fx-base: #ffffff;
+}
+
+/* Light mode Gantt blocks and labels for readability */
+.light .gantt-block {
+    -fx-background-color: #cfe8ff; /* soft light blue */
+    -fx-border-color: #1e2227;
+    -fx-text-fill: #1e2227; /* ensure text is dark */
+}
+.light .label {
+    -fx-text-fill: #1e2227;
+}
+
+/* Dark theme */
+.root.dark {
+    -fx-background-color: #121417;
+    -fx-text-fill: #e6eaf2;
+}
+/* Propagate text color to common controls in dark mode */
+.dark *, .dark .label, .dark .text, .dark .table-view, .dark .table-cell, .dark .table-row-cell,
+.dark .button, .dark .combo-box, .dark .text-field {
+    -fx-text-fill: #e6eaf2;
+}
+.dark .button {
+    -fx-background-color: #2a2f38;
+}
+.dark .toggle-button {
+    -fx-background-color: #2a2f38;
+    -fx-text-fill: #e6eaf2;
+}
+.dark .text-field, .dark .combo-box {
+    -fx-background-color: #1a1f24;
+    -fx-prompt-text-fill: #8892a0;
+}
+.dark .combo-box .list-cell {
+    -fx-background-color: #1a1f24;
+    -fx-text-fill: #e6eaf2;
+}
+.dark .combo-box .arrow-button {
+    -fx-background-color: #2a2f38;
+}
+.dark .table-view {
+    -fx-background-color: #1a1f24;
+    -fx-base: #1a1f24;
+}
+.dark .table-row-cell {
+    -fx-background-color: #1a1f24;
+}
+.dark .table-cell {
+    -fx-border-color: #2a2f38;
+}
+
+/* Gantt block style tweak */
+.gantt-block {
+    -fx-border-color: #8892a0;
+    -fx-background-color: #3b4252;
+}
+
+/* Ensure containers around Gantt are dark/transparent */
+.dark .scroll-pane {
+    -fx-background: transparent;
+    -fx-background-color: transparent;
+}
+.dark .scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+.dark .hbox, .dark .vbox {
+    -fx-background-color: transparent;
+}
+.dark .panel {
+    -fx-background-color: transparent;
+    -fx-border-color: #2a2f38;
+    -fx-border-radius: 6px;
+    -fx-padding: 8px;
+}
+.light .panel {
+    -fx-background-color: transparent;
+    -fx-border-color: #d0d5de;
+    -fx-border-radius: 6px;
+    -fx-padding: 8px;
+}
+.dark .label {
+    -fx-text-fill: #e6eaf2;
+}

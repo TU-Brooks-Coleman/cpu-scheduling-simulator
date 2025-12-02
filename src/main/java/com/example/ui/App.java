@@ -60,6 +60,7 @@ public class App extends Application {
         VBox algorithmSelectionPane = new VBox(15, algorithmSelection, runButton);
         algorithmSelectionPane.setAlignment(Pos.TOP_CENTER);
         algorithmSelectionPane.setPrefWidth(200);
+        algorithmSelectionPane.getStyleClass().add("panel");
 
         // Button row (actions)
         Button addButton = new Button("Add Process");
@@ -128,6 +129,23 @@ public class App extends Application {
         root.setStyle("-fx-padding: 15px;");
         
         Scene scene = new Scene(root, 900, 700);
+        // Load stylesheet and default to light mode
+        scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
+        root.getStyleClass().add("light");
+
+        // Theme toggle (top-right)
+        ToggleButton themeToggle = new ToggleButton("Dark Mode");
+        themeToggle.getStyleClass().add("panel");
+        themeToggle.setSelected(false);
+        themeToggle.selectedProperty().addListener((obs, wasDark, isDark) -> {
+            root.getStyleClass().removeAll("light", "dark");
+            root.getStyleClass().add(isDark ? "dark" : "light");
+            themeToggle.setText(isDark ? "Light Mode" : "Dark Mode");
+        });
+        // Place beside title
+        HBox titleRow = new HBox(10, title, themeToggle);
+        titleRow.setAlignment(Pos.CENTER);
+        root.getChildren().set(0, titleRow);
 
         stage.setScene(scene);
         stage.setTitle("CPU Scheduling Simulation");

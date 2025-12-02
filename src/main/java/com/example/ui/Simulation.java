@@ -32,7 +32,8 @@ public class Simulation extends VBox {
 
         for (ExecutionSlice slice : timeline) {
             Label block = new Label(slice.getProcessId());
-            block.setStyle("-fx-border-color: black; -fx-background-color: lightblue; -fx-alignment: center;");
+            block.getStyleClass().add("gantt-block");
+            block.setStyle("-fx-alignment: center;");
 
             int width = slice.getDuration() * 30; // scale by duration
             block.setMinWidth(width);
@@ -44,6 +45,7 @@ public class Simulation extends VBox {
             Label durationLabel = new Label(String.valueOf(slice.getDuration()));
             durationLabel.setMinWidth(width);
             durationLabel.setAlignment(Pos.CENTER);
+            durationLabel.setStyle("-fx-text-fill: inherit;");
 
             VBox blockWithLabel = new VBox(block, durationLabel);
             blockWithLabel.setAlignment(Pos.CENTER);
