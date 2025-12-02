@@ -124,7 +124,15 @@ public class App extends Application {
         HBox simulationWrapper = new HBox(simulationScroll);
         simulationWrapper.setAlignment(Pos.CENTER);
 
-        VBox root = new VBox(18, title, processForm, buttonRow, threeColumns, simulationWrapper);
+        // Theme toggle (top-right)
+        ToggleButton themeToggle = new ToggleButton("Dark Mode");
+        themeToggle.getStyleClass().add("panel");
+        
+        // Place title and toggle together BEFORE adding to root
+        HBox titleRow = new HBox(10, title, themeToggle);
+        titleRow.setAlignment(Pos.CENTER);
+
+        VBox root = new VBox(18, titleRow, processForm, buttonRow, threeColumns, simulationWrapper);
         root.setAlignment(Pos.TOP_CENTER);
         root.setStyle("-fx-padding: 15px;");
         
@@ -133,19 +141,12 @@ public class App extends Application {
         scene.getStylesheets().add(getClass().getResource("/styles.css").toExternalForm());
         root.getStyleClass().add("light");
 
-        // Theme toggle (top-right)
-        ToggleButton themeToggle = new ToggleButton("Dark Mode");
-        themeToggle.getStyleClass().add("panel");
         themeToggle.setSelected(false);
         themeToggle.selectedProperty().addListener((obs, wasDark, isDark) -> {
             root.getStyleClass().removeAll("light", "dark");
             root.getStyleClass().add(isDark ? "dark" : "light");
             themeToggle.setText(isDark ? "Light Mode" : "Dark Mode");
         });
-        // Place beside title
-        HBox titleRow = new HBox(10, title, themeToggle);
-        titleRow.setAlignment(Pos.CENTER);
-        root.getChildren().set(0, titleRow);
 
         stage.setScene(scene);
         stage.setTitle("CPU Scheduling Simulation");

@@ -93,7 +93,24 @@
     -fx-background-color: transparent;
     -fx-border-color: #d0d5de;
     -fx-border-radius: 6px;
+    -fx-border-width: 1px;
     -fx-padding: 8px;
+}
+
+/* Make process form stand out */
+.light .process-form {
+    -fx-background-color: #ffffff;
+    -fx-border-color: #8892a0;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-padding: 12px;
+}
+.dark .process-form {
+    -fx-background-color: #1a1f24;
+    -fx-border-color: #3b4252;
+    -fx-border-width: 2px;
+    -fx-border-radius: 8px;
+    -fx-padding: 12px;
 }
 .dark .label {
     -fx-text-fill: #e6eaf2;

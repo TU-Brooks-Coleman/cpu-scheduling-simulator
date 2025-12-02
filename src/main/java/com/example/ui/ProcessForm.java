@@ -4,7 +4,9 @@ import com.example.scheduling.Process;
 import javafx.geometry.Insets;
 import javafx.geometry.Pos;
 import javafx.scene.control.Alert;
+import javafx.scene.control.Label;
 import javafx.scene.control.TextField;
+import javafx.scene.layout.HBox;
 import javafx.scene.layout.VBox;
 
 /**
@@ -22,11 +24,26 @@ public class ProcessForm extends VBox {
         arrivalField.setPromptText("Arrival Time");
         burstField.setPromptText("Burst Time");
         priorityField.setPromptText("Priority");
+        
+        idField.setPrefWidth(100);
+        arrivalField.setPrefWidth(100);
+        burstField.setPrefWidth(100);
+        priorityField.setPrefWidth(100);
 
-        this.setSpacing(8);
+        Label header = new Label("Add Process");
+        header.setStyle("-fx-font-weight: bold; -fx-font-size: 14px;");
+
+        HBox row1 = new HBox(8, idField, arrivalField);
+        row1.setAlignment(Pos.CENTER);
+        HBox row2 = new HBox(8, burstField, priorityField);
+        row2.setAlignment(Pos.CENTER);
+
+        this.setSpacing(6);
         this.setAlignment(Pos.CENTER);
-        this.setPadding(new Insets(10,0,0,0));
-        this.getChildren().addAll(idField, arrivalField, burstField, priorityField);
+        this.setPadding(new Insets(10));
+        this.setMaxWidth(450);
+        this.getStyleClass().add("process-form");
+        this.getChildren().addAll(header, row1, row2);
     }
 
     /**
